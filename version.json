@@ -1,16 +1,17 @@
 {
   "app": "songloft-lynx",
   "channel": "dev",
-  "build": "a0a1-gita-apk",
+  "build": "a0a2-github",
   "version": "2.13.16",
-  "build_date": "2026-12-23",
-  "apk": "songloft-lynx-a0a1-debug.apk",
-  "size": 46099789,
-  "sha256": "a52bc4466ee71b502fadec4b87942a56b5035d435af1aaf43e891d384eef5bee",
+  "build_date": "2026-12-24",
+  "apk": "songloft-lynx-a0a2-debug.apk",
+  "size": 47902951,
+  "sha256": "45dd935945b73f7f668b00436573d6a0352e6e56218091ec169ea6f2741bd189",
   "changes": [
     "A0: startup auth resolve timeout + splash retry button",
     "A1: notification/car lyric 3000ms lead compensation",
     "A0-ext: login page multiline server candidates with parallel probe",
-    "A-gita: in-app APK update from private GITA repo (token in secure storage, SHA-256 verified)"
+    "A2: in-app APK update channel with GitHub Releases (default) and private GITA repo (optional)",
+    "A2: token kept in secure storage, SHA-256 verified before system installer"
   ]
 }
