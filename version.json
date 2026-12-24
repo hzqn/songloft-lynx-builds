@@ -1,12 +1,12 @@
 {
   "app": "songloft-lynx",
   "channel": "dev",
-  "build": "a0a6",
+  "build": "a0a7",
   "version": "2.13.16",
   "build_date": "2026-12-24",
-  "apk": "songloft-lynx-a0a6-debug.apk",
-  "size": 47784413,
-  "sha256": "e8f95acc6dd0642135ceb0c52cee80d93a8803e6cec61cbed655265fae2e2d05",
+  "apk": "songloft-lynx-a0a7-debug.apk",
+  "size": 47787562,
+  "sha256": "6565a606942fbe1f792d1d92c3120eb6354e1aab19888071146f23fcbb831d1f",
   "changes": [
     "A0: startup auth resolve timeout + splash retry button",
     "A1: notification/car lyric 3000ms lead compensation",
@@ -21,6 +21,9 @@
     "A5: mid-session GET failover to fastest reachable server without stopping playback",
     "A5: album/facet sort by song count or name with asc/desc toggle",
     "A6: network-change re-probe and auto switch back to fastest server",
-    "A6: lightweight profile switch for same-server addresses (manual and automatic) without resetting playback"
+    "A6: lightweight profile switch for same-server addresses (manual and automatic) without resetting playback",
+    "A7: APK download progress bar with percentage, bytes and speed",
+    "A7: GITA address rows editor with add/remove and bare host:port support",
+    "A7: custom build label shown in About and current bundle (a0a7)"
   ]
 }
